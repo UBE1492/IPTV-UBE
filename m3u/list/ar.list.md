@@ -118,4 +118,4 @@
 | 112 | TV Universidad | stratus.stream.cespi.unlp.edu.ar | <https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8> |
 | 113 | TyC Sports (1080p) | amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv | <https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8> |
 
-Updated at **Tue Dec 01 2026 01:26:56 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 02 2026 01:39:43 GMT+0000 (Coordinated Universal Time)**
