@@ -118,4 +118,4 @@
 | 112 | Zona Latina | IPv4 直链 | <http://179.1.87.75:8098/play/a0dr/index.m3u8> |
 | 113 | Zoom | IPv4 直链 | <http://179.1.87.75:8098/play/a0gh/index.m3u8> |
 
-Updated at **Fri Dec 04 2026 20:29:57 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sat Dec 05 2026 06:47:17 GMT+0000 (Coordinated Universal Time)**
