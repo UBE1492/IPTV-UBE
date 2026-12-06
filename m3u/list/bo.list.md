@@ -124,4 +124,4 @@
 | 118 | VTV Canal 17 (720p) [Not 24/7] | solo.disfrutaenlared.com:1936 | <https://solo.disfrutaenlared.com:1936/vtvcanal/vtvcanal/playlist.m3u8> |
 | 119 | XTOTV (720p) | www.sccbolivia.com | <https://www.sccbolivia.com/dash/720p.mpd> |
 
-Updated at **Sat Dec 05 2026 20:04:05 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sun Dec 06 2026 06:34:44 GMT+0000 (Coordinated Universal Time)**
