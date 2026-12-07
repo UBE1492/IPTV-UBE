@@ -217,3 +217,5 @@ https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bitel.com.pe/
 https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalN.pe@SD",Canal N (1080p)
+http://38.250.174.39:8199/play/a03o/index.m3u8
