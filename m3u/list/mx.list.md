@@ -108,4 +108,4 @@
 | 102 | De Pelicula Latin America (1080p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/depelicula/index.m3u8> |
 | 103 | Azteca Deportes Network (576p) | IPv4 直链 | <http://186.33.57.100:8000/play/a1x4/index.m3u8> |
 
-Updated at **Tue Dec 08 2026 01:34:38 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 08 2026 17:53:18 GMT+0000 (Coordinated Universal Time)**
