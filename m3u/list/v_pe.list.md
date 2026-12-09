@@ -6,4 +6,4 @@
 | --- | ------------ | ---- | ------ |
 | 1 | Latina.SD | photocall.tv | <http://photocall.tv/latina.php/.m3u8> |
 
-Updated at **Tue Dec 08 2026 17:53:38 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 09 2026 03:26:52 GMT+0000 (Coordinated Universal Time)**

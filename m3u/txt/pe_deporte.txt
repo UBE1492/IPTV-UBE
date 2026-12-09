@@ -1,0 +1,3 @@
+Undefined,#genre#
+Movistar_Deportes_(1080p),http://195.178.110.110/movistar/index.m3u8
+L1_Max_(1080p),http://190.93.224.42/LIGA-1-MAX/index.m3u8

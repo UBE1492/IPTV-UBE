@@ -1,0 +1,35 @@
+{
+  "name": "pe_deporte",
+  "updated_at": 1796786812556,
+  "m3u": "https://ube1492.github.io/IPTV-UBE/pe_deporte.m3u",
+  "channels": [
+    {
+      "name": "Movistar Deportes (1080p)",
+      "url": "http://195.178.110.110/movistar/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "L1 Max (1080p)",
+      "url": "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    }
+  ],
+  "categories": {
+    "Otros": [
+      {
+        "name": "Movistar Deportes (1080p)",
+        "url": "http://195.178.110.110/movistar/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "L1 Max (1080p)",
+        "url": "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      }
+    ]
+  }
+}
