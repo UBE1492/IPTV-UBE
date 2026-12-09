@@ -138,4 +138,4 @@
 | 132 | TVE Internacional America (576p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/tve/index.m3u8> |
 | 133 | AXN CEE Romania HD (1080i) | IPv4 直链 | <http://92.83.151.161:8808/play/a049/index.m3u8> |
 
-Updated at **Wed Dec 09 2026 03:26:32 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 09 2026 20:14:41 GMT+0000 (Coordinated Universal Time)**

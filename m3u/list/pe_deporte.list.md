@@ -4,7 +4,7 @@
 
 | No. | Channel Name | From | Source |
 | --- | ------------ | ---- | ------ |
-| 1 | Movistar Deportes (1080p) | IPv4 直链 | <http://195.178.110.110/movistar/index.m3u8> |
-| 2 | L1 Max (1080p) | IPv4 直链 | <http://190.93.224.42/LIGA-1-MAX/index.m3u8> |
+| 1 | L1 Max (1080p) | IPv4 直链 | <http://190.93.224.42/LIGA-1-MAX/index.m3u8> |
+| 2 | Movistar Deportes (1080p) | IPv4 直链 | <http://195.178.110.110/movistar/index.m3u8> |
 
-Updated at **Wed Dec 09 2026 03:26:52 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 09 2026 20:15:00 GMT+0000 (Coordinated Universal Time)**
