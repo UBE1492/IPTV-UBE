@@ -5,5 +5,6 @@
 | No. | Channel Name | From | Source |
 | --- | ------------ | ---- | ------ |
 | 1 | BHTVSD | cdn2.ujjina.com:1935 | <http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u8> |
+| 2 | Latina.SD | photocall.tv | <http://photocall.tv/latina.php/.m3u8> |
 
-Updated at **Wed Dec 09 2026 20:15:00 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 10 2026 13:43:28 GMT+0000 (Coordinated Universal Time)**
