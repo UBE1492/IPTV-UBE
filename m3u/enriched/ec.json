@@ -1,0 +1,767 @@
+{
+  "name": "ec",
+  "updated_at": 1796979570166,
+  "m3u": "https://ube1492.github.io/IPTV-UBE/ec.m3u",
+  "channels": [
+    {
+      "name": "América Estéreo Guayaquil (360p)",
+      "url": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "América Estéreo Ibarra (720p)",
+      "url": "https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "América Estéreo Quito (1080p)",
+      "url": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "América Estéreo Tulcán (614p)",
+      "url": "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Antena Uno RadioVideo (360p)",
+      "url": "https://tvdatta.com:3578/live/antenaunolive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Asomavisión (614p)",
+      "url": "https://asomatv.cloud-ip.cc/livestream/stream.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Bacán Te Veo (360p)",
+      "url": "https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ciracu TV (720p) [Not 24/7]",
+      "url": "https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Duende Tv (720p) [Not 24/7]",
+      "url": "https://live.fansplay.tv/livestreams/21.GdPGZIRcwzZ9vgE5.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Durán TV (480p) [Not 24/7]",
+      "url": "https://cloudvideo.servers10.com:8081/8074/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ecotel TV (720p)",
+      "url": "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ecuador TV (1080p)",
+      "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ecuavisa Guayaquil (1080p) [Not 24/7]",
+      "url": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ecuavisa Quito (1080p) [Not 24/7]",
+      "url": "https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Educa TV (720p) [Not 24/7]",
+      "url": "https://avm.ecuamedia.net/educatv/live/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "FM Mundo (1080p)",
+      "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Gamavision (1080p)",
+      "url": "http://181.78.211.244:8000/play/a0a2/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Gamavisión (720p) [Not 24/7]",
+      "url": "https://stream.esradioecuador.com/hls/stream.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Gaviota TV [Not 24/7]",
+      "url": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "GM7 Digital [Not 24/7]",
+      "url": "https://s2.tvdatta.com:3858/live/gm7digitallive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Hechos Ecuador (1080p) [Not 24/7]",
+      "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "IeanJesus Ecuador (720p)",
+      "url": "https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Infinita TV (1080p)",
+      "url": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Inti TV (1080p) [Not 24/7]",
+      "url": "https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "La Nueva Radio TV 97.7 (1080p)",
+      "url": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "La Perla Radio TV (720p) [Not 24/7]",
+      "url": "https://eu1.servers10.com:8081/8068/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Latacunga TV (360p)",
+      "url": "https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Loreto TV (720p)",
+      "url": "https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "MakroDigital Television (1080p)",
+      "url": "http://205.235.6.29:8000/play/a0wp/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "TV Color Canal 36 (720p)",
+      "url": "https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "TV Legislativa (1080p) [Not 24/7]",
+      "url": "https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "TV Universal Ecuador (720p)",
+      "url": "https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "TVC (720p)",
+      "url": "http://157.100.248.242:8080/TVCHD/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "TvOro (1080p)",
+      "url": "http://45.187.0.19:9090/tvusa/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "UEBI TV Online (720p) [Not 24/7]",
+      "url": "https://ventaxtv.com:3575/live/uebilive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "UNIANDES TV (720p) [Not 24/7]",
+      "url": "https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Unsion TV (1080p)",
+      "url": "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Vos y TV (720p) [Not 24/7]",
+      "url": "https://cloud37.ecuatel.com/vostv/live/manifest.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Wuan+",
+      "url": "https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Zaracay TV (1080p) [Not 24/7]",
+      "url": "https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Magica Tv (1080p)",
+      "url": "https://magicatv.4pu.com/hls/stream.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "El Canal del Futbol (576p)",
+      "url": "http://186.33.57.100:8000/play/a2bk/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ecuador TV (720p)",
+      "url": "http://186.33.57.100:8000/play/a19h/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ecuavisa (1080p)",
+      "url": "http://186.33.57.100:8000/play/a2cl/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "RTS (1080p)",
+      "url": "http://186.33.57.100:8000/play/a19l/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "RTU (1080p)",
+      "url": "http://186.33.57.100:8000/play/a22c/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "TC Television (1080p)",
+      "url": "http://186.33.57.100:8000/play/a2bd/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "TVC (1080p)",
+      "url": "http://186.33.57.100:8000/play/a19k/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Canal Sur (1080p)",
+      "url": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Ecua Stereo Radio TV (720p)",
+      "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Nortvision (720p)",
+      "url": "https://server.asilivehd.com/live/nortvisi.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Radio Online EC (720p)",
+      "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Radio Rocafuerte TV (1080p)",
+      "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "UTV (1080p) [Geo-blocked]",
+      "url": "https://streaming.utn.edu.ec/hls/canal1.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Punto Rojo Radio (1080p)",
+      "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Mel Radio TV (720p)",
+      "url": "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Majestad Television (720p)",
+      "url": "https://revo2.discovr.now/majestadtv.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Curiquingue TV (1080p)",
+      "url": "https://live.teve.pro/live/oscar-martinez/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Milenium Tvi (1080p)",
+      "url": "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Sonovision (614p)",
+      "url": "https://tv.miasonovision.ec/sonovision/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "El Sol Network TV",
+      "url": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "Radio Alegria 98.5 FM",
+      "url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
+      "logo": "",
+      "category": "Otros"
+    },
+    {
+      "name": "UCSG TV (1080p)",
+      "url": "https://webcato.laouy.win/canal/index.m3u8",
+      "logo": "",
+      "category": "Otros"
+    }
+  ],
+  "categories": {
+    "Otros": [
+      {
+        "name": "América Estéreo Guayaquil (360p)",
+        "url": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "América Estéreo Ibarra (720p)",
+        "url": "https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "América Estéreo Quito (1080p)",
+        "url": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "América Estéreo Tulcán (614p)",
+        "url": "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Antena Uno RadioVideo (360p)",
+        "url": "https://tvdatta.com:3578/live/antenaunolive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Asomavisión (614p)",
+        "url": "https://asomatv.cloud-ip.cc/livestream/stream.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Bacán Te Veo (360p)",
+        "url": "https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ciracu TV (720p) [Not 24/7]",
+        "url": "https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Duende Tv (720p) [Not 24/7]",
+        "url": "https://live.fansplay.tv/livestreams/21.GdPGZIRcwzZ9vgE5.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Durán TV (480p) [Not 24/7]",
+        "url": "https://cloudvideo.servers10.com:8081/8074/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ecotel TV (720p)",
+        "url": "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ecuador TV (1080p)",
+        "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ecuavisa Guayaquil (1080p) [Not 24/7]",
+        "url": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ecuavisa Quito (1080p) [Not 24/7]",
+        "url": "https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Educa TV (720p) [Not 24/7]",
+        "url": "https://avm.ecuamedia.net/educatv/live/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "FM Mundo (1080p)",
+        "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Gamavision (1080p)",
+        "url": "http://181.78.211.244:8000/play/a0a2/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Gamavisión (720p) [Not 24/7]",
+        "url": "https://stream.esradioecuador.com/hls/stream.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Gaviota TV [Not 24/7]",
+        "url": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "GM7 Digital [Not 24/7]",
+        "url": "https://s2.tvdatta.com:3858/live/gm7digitallive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Hechos Ecuador (1080p) [Not 24/7]",
+        "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "IeanJesus Ecuador (720p)",
+        "url": "https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Infinita TV (1080p)",
+        "url": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Inti TV (1080p) [Not 24/7]",
+        "url": "https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "La Nueva Radio TV 97.7 (1080p)",
+        "url": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "La Perla Radio TV (720p) [Not 24/7]",
+        "url": "https://eu1.servers10.com:8081/8068/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Latacunga TV (360p)",
+        "url": "https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Loreto TV (720p)",
+        "url": "https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "MakroDigital Television (1080p)",
+        "url": "http://205.235.6.29:8000/play/a0wp/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "TV Color Canal 36 (720p)",
+        "url": "https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "TV Legislativa (1080p) [Not 24/7]",
+        "url": "https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "TV Universal Ecuador (720p)",
+        "url": "https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "TVC (720p)",
+        "url": "http://157.100.248.242:8080/TVCHD/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "TvOro (1080p)",
+        "url": "http://45.187.0.19:9090/tvusa/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "UEBI TV Online (720p) [Not 24/7]",
+        "url": "https://ventaxtv.com:3575/live/uebilive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "UNIANDES TV (720p) [Not 24/7]",
+        "url": "https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Unsion TV (1080p)",
+        "url": "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Vos y TV (720p) [Not 24/7]",
+        "url": "https://cloud37.ecuatel.com/vostv/live/manifest.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Wuan+",
+        "url": "https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Zaracay TV (1080p) [Not 24/7]",
+        "url": "https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Magica Tv (1080p)",
+        "url": "https://magicatv.4pu.com/hls/stream.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "El Canal del Futbol (576p)",
+        "url": "http://186.33.57.100:8000/play/a2bk/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ecuador TV (720p)",
+        "url": "http://186.33.57.100:8000/play/a19h/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ecuavisa (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2cl/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "RTS (1080p)",
+        "url": "http://186.33.57.100:8000/play/a19l/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "RTU (1080p)",
+        "url": "http://186.33.57.100:8000/play/a22c/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "TC Television (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2bd/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "TVC (1080p)",
+        "url": "http://186.33.57.100:8000/play/a19k/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Canal Sur (1080p)",
+        "url": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Ecua Stereo Radio TV (720p)",
+        "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Nortvision (720p)",
+        "url": "https://server.asilivehd.com/live/nortvisi.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Radio Online EC (720p)",
+        "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Radio Rocafuerte TV (1080p)",
+        "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "UTV (1080p) [Geo-blocked]",
+        "url": "https://streaming.utn.edu.ec/hls/canal1.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Punto Rojo Radio (1080p)",
+        "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Mel Radio TV (720p)",
+        "url": "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Majestad Television (720p)",
+        "url": "https://revo2.discovr.now/majestadtv.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Curiquingue TV (1080p)",
+        "url": "https://live.teve.pro/live/oscar-martinez/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Milenium Tvi (1080p)",
+        "url": "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Sonovision (614p)",
+        "url": "https://tv.miasonovision.ec/sonovision/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "El Sol Network TV",
+        "url": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "Radio Alegria 98.5 FM",
+        "url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
+        "logo": "",
+        "category": "Otros"
+      },
+      {
+        "name": "UCSG TV (1080p)",
+        "url": "https://webcato.laouy.win/canal/index.m3u8",
+        "logo": "",
+        "category": "Otros"
+      }
+    ]
+  }
+}

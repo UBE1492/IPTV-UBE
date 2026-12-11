@@ -7,4 +7,4 @@
 | 1 | RPP Noticias Perú | mdstrm.com | <https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/live.m3u8> |
 | 2 | Radio Oxígeno Perú | mdstrm.com | <https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/icecast.audio> |
 
-Updated at **Thu Dec 10 2026 13:43:18 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Dec 11 2026 08:59:39 GMT+0000 (Coordinated Universal Time)**
