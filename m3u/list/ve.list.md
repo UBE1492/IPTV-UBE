@@ -29,4 +29,4 @@
 | 23 | Wata Vision (1080p) | 183.giatvcdn.com | <https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8> |
 | 24 | Onza TV (1080p) | streaming.hostpannel.lat | <https://streaming.hostpannel.lat/hls/video_156/index.m3u8> |
 
-Updated at **Fri Dec 11 2026 08:59:30 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sat Dec 12 2026 05:27:41 GMT+0000 (Coordinated Universal Time)**
