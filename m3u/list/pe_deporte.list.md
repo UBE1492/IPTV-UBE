@@ -5,11 +5,11 @@
 | No. | Channel Name | From | Source |
 | --- | ------------ | ---- | ------ |
 | 1 | ESPN 2 | IPv4 直链 | <http://179.1.87.75:8098/play/a0ew/index.m3u8> |
-| 2 | Fox Sports 2 | IPv4 直链 | <http://179.1.87.75:8098/play/a0fg/index.m3u8> |
-| 3 | ESPN 4 | IPv4 直链 | <http://179.1.87.75:8098/play/a0fu/index.m3u8> |
+| 2 | ESPN 4 | IPv4 直链 | <http://179.1.87.75:8098/play/a0fu/index.m3u8> |
+| 3 | ESPN 3 | IPv4 直链 | <http://179.1.87.75:8098/play/a0hn/index.m3u8> |
 | 4 | Fox Sports 3 | IPv4 直链 | <http://179.1.87.75:8098/play/a0fh/index.m3u8> |
-| 5 | ESPN 3 | IPv4 直链 | <http://179.1.87.75:8098/play/a0hn/index.m3u8> |
+| 5 | Fox Sports 2 | IPv4 直链 | <http://179.1.87.75:8098/play/a0fg/index.m3u8> |
 | 6 | Movistar Deportes (1080p) | IPv4 直链 | <http://195.178.110.110/movistar/index.m3u8> |
 | 7 | L1 Max (1080p) | IPv4 直链 | <http://190.93.224.42/LIGA-1-MAX/index.m3u8> |
 
-Updated at **Sat Dec 12 2026 21:47:57 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sun Dec 13 2026 12:25:26 GMT+0000 (Coordinated Universal Time)**
